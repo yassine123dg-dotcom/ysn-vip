@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Marketplace - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Free Fire Market</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="panels.html">Panels</a></li>
+                <li><a href="bots.html">Bots</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Welcome to Free Fire Marketplace</h1>
+            <p>Buy diamonds, skins, and boosts for the ultimate gaming experience.</p>
+            <button onclick="alert('Redirect to Products')">Shop Now</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Free Fire Marketplace. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
